@@ -8,7 +8,7 @@ RUN bun run build
 
 # Nitro's node_modules layout follows Node resolution; Bun does not resolve
 # sibling packages the same way and can crash at runtime.
-FROM node:20-bookworm-slim
+FROM node:26-bookworm-slim
 # Coolify Dockerfile deploys probe with curl/wget; slim has neither.
 RUN apt-get update \
   && apt-get install -y --no-install-recommends curl \
